@@ -1,8 +1,14 @@
-# Clint Gabaree — Astro
+# Clint Gabaree
 
-Personal website introducing interests in technology, programming, chess, soccer, and creative projects.
+How much of a personal project belongs online? This site gives Clint room to share what interests him while keeping the public footprint small. Each addition starts with an editorial decision about what a visitor needs to see.
 
-Live site: [clintgabaree.com](https://clintgabaree.com/).
+Clint’s site introduces his interests in programming, technology, chess, soccer and creative projects. The three-page design keeps navigation simple and gives future projects a stable home.
+
+[Visit the website](https://clintgabaree.com/) · [Browse all 3 public pages](docs/PAGES.md) · [Read the engineering notes](docs/SITE.md) · [Release checklist](WEBSITE-WORKFLOW/00-START-HERE.md)
+
+## What we verified
+
+On December 23, 2026, we checked every canonical page against the live XML sitemap. All 3 returned the expected HTML and canonical URL.
 
 ## How it is built
 
